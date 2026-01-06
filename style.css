@@ -1,0 +1,98 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.spacebetween{
+    justify-content: space-between;
+}
+
+h1{
+    color: red;
+}
+
+h3{
+    color: red;
+}
+
+p{
+    color: red;
+}
+.large30{
+    width:30%;
+}
+
+.boite{
+    height: 200px;
+}
+
+w-15{
+    width: 15%;
+}
+
+
+
+
+
+
+
+@media all and (max-width: 700px){
+
+    h1{
+        color: blue;
+    }
+    p{
+        color: blue
+    }
+    h3{
+        color: blue;
+    }
+    
+}
+
+
+@media all and (max-width: 400px){
+
+    .moyen30{
+        width: 30%;
+    }
+
+     h1{
+        color:brown;
+    }
+
+    h3{
+        color: brown;
+    }
+
+    p{
+        color: brown;
+    }
+}
+
+@media all and (max-width: 200px){
+
+ .small100{
+        width: 100%;
+    }
+
+   h1{
+        color:green;
+    }
+
+    h3{
+        color: green;
+    }
+
+    p{
+        color: green;
+    }
+
+}
